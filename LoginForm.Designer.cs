@@ -40,6 +40,7 @@ namespace CollegeComplaintsSystem
             // 
             // btnLogin
             // 
+            this.btnLogin.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnLogin.Location = new System.Drawing.Point(372, 292);
             this.btnLogin.Name = "btnLogin";
             this.btnLogin.Size = new System.Drawing.Size(75, 23);
@@ -119,6 +120,7 @@ namespace CollegeComplaintsSystem
             this.Controls.Add(this.btnLogin);
             this.Name = "LoginForm";
             this.Text = "Login ";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.ResumeLayout(false);
             this.PerformLayout();
 

@@ -29,7 +29,9 @@ namespace CollegeComplaintsSystem
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ViewMyComplaintsForm));
             this.dgvMyComplaints = new System.Windows.Forms.DataGridView();
+            this.btnBack = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvMyComplaints)).BeginInit();
             this.SuspendLayout();
             // 
@@ -47,14 +49,29 @@ namespace CollegeComplaintsSystem
             this.dgvMyComplaints.Size = new System.Drawing.Size(895, 522);
             this.dgvMyComplaints.TabIndex = 0;
             // 
+            // btnBack
+            // 
+            this.btnBack.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBack.Image = ((System.Drawing.Image)(resources.GetObject("btnBack.Image")));
+            this.btnBack.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnBack.Location = new System.Drawing.Point(40, 433);
+            this.btnBack.Name = "btnBack";
+            this.btnBack.Size = new System.Drawing.Size(109, 49);
+            this.btnBack.TabIndex = 1;
+            this.btnBack.Text = "    BACK";
+            this.btnBack.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnBack.UseVisualStyleBackColor = true;
+            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
+            // 
             // ViewMyComplaintsForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(895, 522);
+            this.Controls.Add(this.btnBack);
             this.Controls.Add(this.dgvMyComplaints);
             this.Name = "ViewMyComplaintsForm";
-            this.Text = "Form1";
+            this.Text = "My Complaints";
             this.Load += new System.EventHandler(this.ViewMyComplaintsForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvMyComplaints)).EndInit();
             this.ResumeLayout(false);
@@ -64,5 +81,6 @@ namespace CollegeComplaintsSystem
         #endregion
 
         private System.Windows.Forms.DataGridView dgvMyComplaints;
+        private System.Windows.Forms.Button btnBack;
     }
 }

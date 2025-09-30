@@ -55,5 +55,17 @@ namespace CollegeComplaintsSystem
                 MessageBox.Show("An error occurred while submitting the complaint: " + ex.Message, "Error");
             }
         }
+
+   
+
+        private void picBack_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

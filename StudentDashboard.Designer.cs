@@ -75,7 +75,7 @@ namespace CollegeComplaintsSystem
             this.Controls.Add(this.lblWelcome);
             this.Controls.Add(this.btnSubmitComplaint);
             this.Name = "StudentDashboard";
-            this.Text = "Form1";
+            this.Text = "Saraswati College - Complaint Management System - Student Dashboard";
             this.Load += new System.EventHandler(this.StudentDashboard_Load);
             this.ResumeLayout(false);
             this.PerformLayout();

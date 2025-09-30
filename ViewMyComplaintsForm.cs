@@ -27,30 +27,41 @@ namespace CollegeComplaintsSystem
             {
                 using (SqlConnection conn = DBConnection.GetConnection())
                 {
-                    // This query selects complaints only for the logged-in user.
-                    string query = "SELECT ComplaintType, Description, DateSubmitted, Status FROM Complaints WHERE UserID = @UserID ORDER BY DateSubmitted DESC";
+                    // --- 1. THE QUERY IS UPDATED HERE ---
+                    // We've added "AdminResponse" to the list of columns to fetch.
+                    string query = "SELECT ComplaintType, Description, DateSubmitted, Status, AdminResponse FROM Complaints WHERE UserID = @UserID ORDER BY DateSubmitted DESC";
 
-                    // SqlDataAdapter is perfect for filling a DataGridView.
                     SqlDataAdapter adapter = new SqlDataAdapter(query, conn);
                     adapter.SelectCommand.Parameters.AddWithValue("@UserID", this.studentId);
 
-                    // A DataTable will hold the data from our query.
                     DataTable dataTable = new DataTable();
                     adapter.Fill(dataTable);
 
-                    // We set the DataGridView's data source to our table.
                     dgvMyComplaints.DataSource = dataTable;
-                    // 1. Allow rows to automatically resize their height.
-                    dgvMyComplaints.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
 
-                    // 2. Tell the "Description" column to wrap its text.
+                    // --- 2. WE APPLY FORMATTING TO THE NEW COLUMN ---
+                    // This ensures both long descriptions and long responses wrap correctly.
+                    dgvMyComplaints.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
                     dgvMyComplaints.Columns["Description"].DefaultCellStyle.WrapMode = DataGridViewTriState.True;
+
+                    // This line is new!
+                    if (dgvMyComplaints.Columns.Contains("AdminResponse"))
+                    {
+                        dgvMyComplaints.Columns["AdminResponse"].DefaultCellStyle.WrapMode = DataGridViewTriState.True;
+                        dgvMyComplaints.Columns["AdminResponse"].HeaderText = "Admin Response";
+                        dgvMyComplaints.Columns["DateSubmitted"].HeaderText = "Date Submitted";
+                    }
                 }
             }
             catch (Exception ex)
             {
                 MessageBox.Show("An error occurred while loading your complaints: " + ex.Message, "Error");
             }
+        }
+
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }
