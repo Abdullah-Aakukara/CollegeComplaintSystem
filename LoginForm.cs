@@ -4,9 +4,11 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Text;
 using System.Windows.Forms;
+
 
 namespace CollegeComplaintsSystem
 {
@@ -75,6 +77,21 @@ namespace CollegeComplaintsSystem
             {
                 MessageBox.Show("An error occurred: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+        private void LoginForm_Paint(object sender, PaintEventArgs e)
+        {
+            
+                // Define the two colors for our gradient
+                Color color1 = Color.WhiteSmoke; // Our light background color
+                Color color2 = Color.LightSteelBlue;   // A very light, professional blue
+
+                // Create the brush that will draw the gradient
+                LinearGradientBrush brush = new LinearGradientBrush(this.ClientRectangle, color1, color2, 90F);
+
+                // Fill the form's background with the gradient brush
+                e.Graphics.FillRectangle(brush, this.ClientRectangle);
+            
         }
     }
 }

@@ -15,7 +15,7 @@ namespace CollegeComplaintsSystem
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new SubmitComplaintForm(2));
+            Application.Run(new LoginForm());
         }
     }
 }
