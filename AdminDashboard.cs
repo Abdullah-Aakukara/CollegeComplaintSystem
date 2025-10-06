@@ -23,5 +23,15 @@ namespace CollegeComplaintsSystem
                 viewAllForm.Show();
             
         }
+
+        private void picLogout_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void picClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

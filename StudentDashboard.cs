@@ -21,7 +21,7 @@ namespace CollegeComplaintsSystem
 
         private void StudentDashboard_Load(object sender, EventArgs e)
         {
-            this.Text = "Student Dashboard (User ID: " + loggedInStudentId + ")";
+            lblTitle.Text = "Student Dashboard (User ID: " + loggedInStudentId + ")";
         }
 
         private void btnSubmitComplaint_Click(object sender, EventArgs e)
@@ -36,6 +36,18 @@ namespace CollegeComplaintsSystem
             // We will also create this form later.
             ViewMyComplaintsForm viewForm = new ViewMyComplaintsForm(loggedInStudentId);
             viewForm.ShowDialog();
+        }
+
+        private void picClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+            // Close the current Student Dashboard form
+            this.Close();
+
         }
     }
 }

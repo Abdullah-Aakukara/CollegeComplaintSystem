@@ -95,7 +95,7 @@ namespace CollegeComplaintsSystem
             this.panel1.Location = new System.Drawing.Point(0, 0);
             this.panel1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1269, 52);
+            this.panel1.Size = new System.Drawing.Size(1334, 52);
             this.panel1.TabIndex = 8;
             // 
             // picBack
@@ -129,7 +129,7 @@ namespace CollegeComplaintsSystem
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(502, 7);
+            this.label2.Location = new System.Drawing.Point(502, 1);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(394, 45);
             this.label2.TabIndex = 1;
@@ -189,7 +189,7 @@ namespace CollegeComplaintsSystem
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.ClientSize = new System.Drawing.Size(1269, 638);
+            this.ClientSize = new System.Drawing.Size(1334, 638);
             this.Controls.Add(this.txtDescription);
             this.Controls.Add(this.dtpDate);
             this.Controls.Add(this.cmbComplaintType);

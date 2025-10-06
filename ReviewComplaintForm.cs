@@ -36,7 +36,7 @@ namespace CollegeComplaintsSystem
                         if (reader.Read())
                         {
                             // We now populate the UserID label along with the textboxes.
-                            lblUserID.Text = "Student UserID: " + reader["UserID"].ToString();
+                            lblUserID.Text = "Student's UserID: " + reader["UserID"].ToString();
                             txtDescription.Text = reader["Description"].ToString();
                             txtAdminResponse.Text = reader["AdminResponse"].ToString();
                         }
@@ -106,5 +106,17 @@ namespace CollegeComplaintsSystem
                 MessageBox.Show("Error updating complaint: " + ex.Message);
             }
         }
+
+        private void picBack_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void picClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+       
     }
 }

@@ -31,6 +31,23 @@ namespace CollegeComplaintsSystem
                     adapter.Fill(dataTable);
 
                     dgvAllComplaints.DataSource = dataTable;
+                    
+
+                    // Set the mode to Fill.
+                    dgvAllComplaints.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+
+                    // Give the most space to the Description column.
+                    dgvAllComplaints.Columns["Description"].FillWeight = 30; // 50% of 
+                    dgvAllComplaints.Columns["Description"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+
+                    // Give a medium amount of space to other text columns.
+                    dgvAllComplaints.Columns["ComplaintType"].FillWeight = 17;
+                    dgvAllComplaints.Columns["DateSubmitted"].FillWeight = 18;
+                    dgvAllComplaints.Columns["Status"].FillWeight = 10;
+
+                    // Give the least amount of space to the ID columns.
+                    dgvAllComplaints.Columns["ComplaintID"].FillWeight = 15;
+                    dgvAllComplaints.Columns["UserID"].FillWeight = 10;
 
                     // Apply the same formatting improvements as the student form
                     dgvAllComplaints.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
@@ -59,5 +76,17 @@ namespace CollegeComplaintsSystem
                 LoadAllComplaints();
             }
         }
+
+        private void picBack_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void picClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        
     }
 }
